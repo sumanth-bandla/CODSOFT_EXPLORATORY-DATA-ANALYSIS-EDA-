@@ -1,6 +1,6 @@
-# CODSOFT_EXPLORATORY-DATA-ANALYSIS-EDA- 
+# CODSOFT_EXPLORATORY-DATA-ANALYSIS-EDA-
 
-# 🚢 Exploratory Data Analysis (EDA) on Titanic Dataset
+## 🚢 Exploratory Data Analysis (EDA) on Titanic Dataset
 
 ## 📌 Internship
 
@@ -12,7 +12,7 @@
 
 ---
 
-# 📖 Project Overview
+## 📖 Project Overview
 
 This project performs Exploratory Data Analysis (EDA) on the Titanic dataset.
 
@@ -20,7 +20,7 @@ The objective is to understand the dataset using statistical summaries and visua
 
 ---
 
-# 🎯 Objectives
+## 🎯 Objectives
 
 - Load and explore the dataset
 - Perform descriptive statistics
@@ -33,7 +33,7 @@ The objective is to understand the dataset using statistical summaries and visua
 
 ---
 
-# 📂 Dataset
+## 📂 Dataset
 
 Dataset Used:
 
@@ -41,7 +41,7 @@ Titanic - Machine Learning from Disaster.csv
 
 ---
 
-# 🛠 Technologies Used
+## 🛠 Technologies Used
 
 - Python
 - Pandas
@@ -51,7 +51,7 @@ Titanic - Machine Learning from Disaster.csv
 
 ---
 
-# 📊 Exploratory Analysis Performed
+## 📊 Exploratory Analysis Performed
 
 ## Descriptive Statistics
 
@@ -96,7 +96,7 @@ Boxplots were used to detect outliers in:
 
 ---
 
-# 📈 Business Questions Answered
+## 📈 Business Questions Answered
 
 1. Which gender survived more?
 
@@ -110,7 +110,7 @@ Boxplots were used to detect outliers in:
 
 ---
 
-# 📌 Key Findings
+## 📌 Key Findings
 
 - Female passengers had a much higher survival rate.
 - First Class passengers survived more frequently.
@@ -120,7 +120,7 @@ Boxplots were used to detect outliers in:
 
 ---
 
-# ▶️ Run the Project
+## ▶️ Run the Project
 
 Install dependencies
 
@@ -136,7 +136,7 @@ python eda_titanic.py
 
 ---
 
-# 📷 Output
+## 📷 Output
 
 The project generates:
 
@@ -148,6 +148,6 @@ The project generates:
 
 ---
 
-# 👨‍💻 Author
+## 👨‍💻 Author
 
 Sunny
